@@ -1,0 +1,29 @@
+/* ==========================================================================
+   Custom override — Sistem Keuangan TPQ
+   Warna font utama diubah dari abu-abu (#69707a) bawaan SB Admin Pro → hitam.
+   Badge dikecualikan (tetap pakai warna aslinya).
+   File ini di-load SETELAH styles.css, jadi menimpa warna default template.
+   ========================================================================== */
+
+:root {
+    --bs-body-color: #000000;
+    --bs-body-color-rgb: 0, 0, 0;
+    --bs-gray-600: #000000;
+}
+
+body {
+    color: #000000;
+}
+
+/* Teks yang di template aslinya abu-abu → hitam.
+   Dikecualikan: badge (dan isinya), tombol, link, serta teks berwarna
+   semantik (text-primary/success/danger/dll) supaya tetap berwarna. */
+body :not(.badge):not(.badge *):not(.btn):not(.btn *):not(a):not(.text-primary):not(.text-secondary):not(.text-success):not(.text-danger):not(.text-warning):not(.text-info):not(.text-white):not(.text-light):not(i):not(svg) {
+    color: #000000;
+}
+
+/* Pastikan badge benar-benar tidak terpengaruh */
+.badge,
+.badge * {
+    color: revert;
+}

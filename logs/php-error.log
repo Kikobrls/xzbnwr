@@ -1,0 +1,48 @@
+[30-Jul-2026 10:12:47 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /var/www/html/config/database.php:14
+Stack trace:
+#0 /var/www/html/config/database.php(14): mysqli_connect('db', 'keuangan_user', Object(SensitiveParameterValue), 'keuangan_tpq')
+#1 /var/www/html/includes/header.php(9): require_once('/var/www/html/c...')
+#2 /var/www/html/index.php(8): require_once('/var/www/html/i...')
+#3 {main}
+  thrown in /var/www/html/config/database.php on line 14
+[30-Jul-2026 10:27:34 UTC] PHP Fatal error:  Uncaught mysqli_sql_exception: Connection refused in /var/www/html/config/database.php:14
+Stack trace:
+#0 /var/www/html/config/database.php(14): mysqli_connect('db', 'keuangan_user', Object(SensitiveParameterValue), 'keuangan_tpq')
+#1 /var/www/html/includes/header.php(9): require_once('/var/www/html/c...')
+#2 /var/www/html/index.php(8): require_once('/var/www/html/i...')
+#3 {main}
+  thrown in /var/www/html/config/database.php on line 14
+[30-Jul-2026 10:35:15 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/pages/kelas/index.php on line 9
+[30-Jul-2026 17:35:15 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 17
+[30-Jul-2026 17:35:15 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 18
+[30-Jul-2026 17:35:15 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/config/app.php on line 19
+[30-Jul-2026 17:35:15 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/includes/header.php on line 3
+[30-Jul-2026 10:35:31 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/pages/iuran/index.php on line 9
+[30-Jul-2026 17:35:31 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 17
+[30-Jul-2026 17:35:31 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 18
+[30-Jul-2026 17:35:31 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/config/app.php on line 19
+[30-Jul-2026 17:35:31 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/includes/header.php on line 3
+[30-Jul-2026 13:34:55 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/pages/kelas/index.php on line 9
+[30-Jul-2026 20:34:55 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 17
+[30-Jul-2026 20:34:55 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 18
+[30-Jul-2026 20:34:55 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/config/app.php on line 19
+[30-Jul-2026 20:34:55 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/includes/header.php on line 3
+[30-Jul-2026 13:35:08 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/pages/kelas/index.php on line 9
+[30-Jul-2026 20:35:08 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 17
+[30-Jul-2026 20:35:08 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 18
+[30-Jul-2026 20:35:08 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/config/app.php on line 19
+[30-Jul-2026 20:35:08 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/includes/header.php on line 3
+[30-Jul-2026 13:35:18 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/pages/kelas/index.php on line 9
+[30-Jul-2026 20:35:18 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 17
+[30-Jul-2026 20:35:18 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 18
+[30-Jul-2026 20:35:18 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/config/app.php on line 19
+[30-Jul-2026 20:35:18 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/includes/header.php on line 3
+[30-Jul-2026 13:37:24 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/pages/kelas/index.php on line 9
+[30-Jul-2026 20:37:24 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 17
+[30-Jul-2026 20:37:24 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 18
+[30-Jul-2026 20:37:24 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/config/app.php on line 19
+[30-Jul-2026 20:37:24 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/includes/header.php on line 3
+[30-Jul-2026 13:56:26 UTC] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/pages/kelas/index.php on line 9
+[30-Jul-2026 20:56:26 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 17
+[30-Jul-2026 20:56:26 Asia/Jakarta] PHP Warning:  ini_set(): Session ini settings cannot be changed after headers have already been sent in /var/www/html/config/app.php on line 18
+[30-Jul-2026 20:56:26 Asia/Jakarta] PHP Warning:  session_start(): Session cannot be started after headers have already been sent in /var/www/html/config/app.php on line 19
